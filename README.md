@@ -4,7 +4,7 @@ A full-stack cricket match organizer for campus leagues. The responsive React in
 
 ## Live deployment
 
-**Render URL:** Pending deployment. This project folder is not connected to a GitHub repository or Render service yet, so a working public URL cannot be listed until it is deployed. After deployment, replace this line with the public `https://…onrender.com` URL and push the updated README to GitHub.
+**Render URL:** [https://boundary-cricket-organizer.onrender.com](https://boundary-cricket-organizer.onrender.com) (service status shows Live in Render).
 
 Render blueprint: [`render.yaml`](render.yaml). The service uses `/api/health` for its health check. On the free plan, the service may take a little time to wake after being idle.
 
