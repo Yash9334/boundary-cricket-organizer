@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: boundary-cricket-organizer
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xmx384m
